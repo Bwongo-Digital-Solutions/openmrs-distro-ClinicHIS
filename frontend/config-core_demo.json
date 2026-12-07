@@ -19,6 +19,14 @@
       }
     }
   },
+   "@openmrs/esm-billing-app": {
+    "defaultCurrency": "UGX",
+    "country": "Uganda",
+    "logo": {
+      "src": "/openmrs/spa/billing-logo.jpg",
+      "alt": "UG" 
+    }
+  },
   "@openmrs/esm-service-queues-app": {
     "statusConfigs": [
       {
