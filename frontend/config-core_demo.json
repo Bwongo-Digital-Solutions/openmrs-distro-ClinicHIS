@@ -60,6 +60,9 @@
         "name": "ClinicHIS"
       }
     },
+     "@openmrs/esm-laboratory-app": {
+    "labTableColumns": ["name", "patientId", "urgency", "age", "sex", "totalOrders", "action"]
+  },
     "@openmrs/esm-patient-registration-app": {
       "fieldConfigurations": {
         "gender": [
