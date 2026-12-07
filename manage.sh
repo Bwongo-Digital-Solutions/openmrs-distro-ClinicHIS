@@ -36,7 +36,7 @@ print_error() {
 show_usage() {
     cat << EOF
 ${GREEN}╔════════════════════════════════════════════════════════════╗${NC}
-${GREEN}║         ClinicEMR - Docker Management Script              ║${NC}
+${GREEN}║         ClinicHIS - Docker Management Script              ║${NC}
 ${GREEN}╚════════════════════════════════════════════════════════════╝${NC}
 
 ${BLUE}Interactive Mode:${NC}
@@ -387,8 +387,8 @@ push_to_dockerhub() {
     echo ""
     
     for IMAGE in "${IMAGES[@]}"; do
-        LOCAL_IMAGE="openmrs-03-distro-clinicemr-${IMAGE}"
-        REMOTE_IMAGE="${DOCKER_USERNAME}/openmrs-clinicemr-${IMAGE}:${IMAGE_TAG}"
+        LOCAL_IMAGE="openmrs-03-distro-clinichis-${IMAGE}"
+        REMOTE_IMAGE="${DOCKER_USERNAME}/openmrs-clinichis-${IMAGE}:${IMAGE_TAG}"
         
         print_info "Processing ${IMAGE}..."
         
@@ -414,7 +414,7 @@ push_to_dockerhub() {
     print_success "Push operation completed!"
     print_info "Images pushed:"
     for IMAGE in "${IMAGES[@]}"; do
-        echo "  - ${DOCKER_USERNAME}/openmrs-clinicemr-${IMAGE}:${IMAGE_TAG}"
+        echo "  - ${DOCKER_USERNAME}/openmrs-clinichis-${IMAGE}:${IMAGE_TAG}"
     done
 }
 
@@ -444,8 +444,8 @@ tag_images() {
     echo ""
     
     for IMAGE in "${IMAGES[@]}"; do
-        LOCAL_IMAGE="openmrs-03-distro-clinicemr-${IMAGE}"
-        REMOTE_IMAGE="${DOCKER_USERNAME}/openmrs-clinicemr-${IMAGE}:${TAG}"
+        LOCAL_IMAGE="openmrs-03-distro-clinichis-${IMAGE}"
+        REMOTE_IMAGE="${DOCKER_USERNAME}/openmrs-clinichis-${IMAGE}:${TAG}"
         
         print_info "Tagging ${IMAGE}..."
         docker tag "${LOCAL_IMAGE}" "${REMOTE_IMAGE}"
@@ -459,7 +459,7 @@ tag_images() {
     
     echo ""
     print_success "Tagging completed!"
-    print_info "To push these images, run: docker push ${DOCKER_USERNAME}/openmrs-clinicemr-<service>:${TAG}"
+    print_info "To push these images, run: docker push ${DOCKER_USERNAME}/openmrs-clinichis-<service>:${TAG}"
 }
 
 # Fallback polling mode for watch
@@ -519,7 +519,7 @@ open_shell() {
 show_menu() {
     clear
     echo -e "${GREEN}╔════════════════════════════════════════════════════════════╗${NC}"
-    echo -e "${GREEN}║         ClinicEMR - Docker Management Menu                 ║${NC}"
+    echo -e "${GREEN}║         ClinicHIS - Docker Management Menu                 ║${NC}"
     echo -e "${GREEN}╚════════════════════════════════════════════════════════════╝${NC}"
     echo ""
     echo -e "${BLUE}Basic Operations:${NC}"

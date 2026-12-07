@@ -1,6 +1,6 @@
 # Windows Setup Guide
 
-Quick guide for running OpenMRS ClinicEMR on Windows.
+Quick guide for running OpenMRS ClinicHIS on Windows.
 
 ## 🪟 Prerequisites
 

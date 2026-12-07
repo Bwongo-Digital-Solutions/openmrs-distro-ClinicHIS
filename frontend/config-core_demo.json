@@ -43,7 +43,7 @@
       "Brand color #1": "#00008B",
       "logo": {
         "src": "/openmrs/spa/logo.svg",
-        "alt": "ClinicEMR - Medical Records System"
+        "alt": "ClinicHIS - Medical Records System"
       },
       "Brand color #2": "#0000FF",
       "Brand color #3": "#0E3386"
@@ -51,13 +51,13 @@
     "@openmrs/esm-login-app": {
       "logo": {
         "src": "/openmrs/spa/logo.svg",
-        "alt": "ClinicEMR - Medical Records System"
+        "alt": "ClinicHIS - Medical Records System"
       }
     },
     "@openmrs/esm-primary-navigation-app": {
       "logo": {
         "src": "/openmrs/spa/logo-white.svg",
-        "name": "ClinicEMR"
+        "name": "ClinicHIS"
       }
     },
     "@openmrs/esm-patient-registration-app": {

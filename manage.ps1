@@ -252,8 +252,8 @@ function Push-ToDockerHub {
     Write-Host ""
     
     foreach ($image in $images) {
-        $localImage = "openmrs-03-distro-clinicemr-$image"
-        $remoteImage = "$username/openmrs-clinicemr-${image}:$tag"
+        $localImage = "openmrs-03-distro-clinichis-$image"
+        $remoteImage = "$username/openmrs-clinichis-${image}:$tag"
         
         Write-Info "Processing $image..."
         
@@ -299,8 +299,8 @@ function Tag-Images {
     Write-Host ""
     
     foreach ($image in $images) {
-        $localImage = "openmrs-03-distro-clinicemr-$image"
-        $remoteImage = "$username/openmrs-clinicemr-${image}:$Tag"
+        $localImage = "openmrs-03-distro-clinichis-$image"
+        $remoteImage = "$username/openmrs-clinichis-${image}:$Tag"
         
         Write-Info "Tagging $image..."
         docker tag $localImage $remoteImage
@@ -403,7 +403,7 @@ function Show-Usage {
     Write-Host @"
 
 ====================================================================
-         ClinicEMR - Docker Management Script (PowerShell)
+         ClinicHIS - Docker Management Script (PowerShell)
 ====================================================================
 
 Interactive Mode:
@@ -462,7 +462,7 @@ Examples:
 function Show-Menu {
     Clear-Host
     Write-Host "====================================================================" -ForegroundColor Green
-    Write-Host "         ClinicEMR - Docker Management Menu (PowerShell)           " -ForegroundColor Green
+    Write-Host "         ClinicHIS - Docker Management Menu (PowerShell)           " -ForegroundColor Green
     Write-Host "====================================================================" -ForegroundColor Green
     Write-Host ""
     Write-Host "Basic Operations:" -ForegroundColor Cyan

@@ -1,76 +1,21 @@
-# Custom Assets Directory
+# ClinicHIS branding assets
 
-## Current Logos
+This directory contains the ClinicHIS and Eron Medical Services artwork used by the frontend.
 
-✅ **ClinicEMR Logo** - Dual logo system configured!
+## Active frontend logos
 
-### Colored Logo (`logo.svg`)
-- Used on: **Login screen** and white backgrounds
-- Colors: Vibrant blue (#2738F5) with cardiogram/ECG icon
-- Features: "Medical Records System" subtitle, heartbeat waveform, transparent background
+- `logo.svg` — ClinicHIS full-colour logo used on login screens and light backgrounds.
+- `logo-white.svg` — white ClinicHIS logo for the primary navigation bar and dark backgrounds.
 
-### White Logo (`logo-white.svg`)
-- Used on: **Navigation bar** and colored backgrounds
-- Colors: White (#FFFFFF) with cardiogram/ECG icon
-- Features: Same design, optimized for visibility on colored backgrounds
+The OpenMRS frontend configuration references these files at `/openmrs/spa/logo.svg` and `/openmrs/spa/logo-white.svg`.
 
-This dual-logo approach ensures the logo is always visible and professional regardless of background color.
+## Additional ClinicHIS images
 
-## Replacing the Logos
+- `clinichis.png` — ClinicHIS image asset.
+- `eron-logo.png` — Eron Medical Services logo asset.
 
-To use your own logos instead:
+All files in this directory are copied into the frontend web root by `frontend/Dockerfile`. They can be referenced by the frontend at their deployed asset paths.
 
-### Option 1: Replace Both Logos (Recommended)
+## Replacing branding
 
-1. **Create your logo variants**:
-   - Colored version for white backgrounds
-   - White version for colored backgrounds
-
-2. **Replace the files**:
-   ```bash
-   # Colored logo (for login/white backgrounds)
-   cp /path/to/your/logo-colored.svg logo.svg
-   
-   # White logo (for navbar/colored backgrounds)
-   cp /path/to/your/logo-white.svg logo-white.svg
-   ```
-
-3. **If using hot reload** (changes apply immediately):
-   ```bash
-   # Just refresh your browser (Ctrl+Shift+R to clear cache)
-   ```
-
-4. **If not using hot reload**:
-   ```bash
-   cd ../..
-   ./manage.sh rebuild
-   ```
-
-### Option 2: Single Logo Only
-
-If you only want one logo for all contexts:
-
-1. **Replace both files with the same logo**:
-   ```bash
-   cp /path/to/your/logo.svg logo.svg
-   cp /path/to/your/logo.svg logo-white.svg
-   ```
-
-2. **Ensure your logo works on both light and dark backgrounds**
-   - Use a neutral color scheme, OR
-   - Add a background/stroke to ensure visibility
-
-### Logo Requirements:
-- **Format**: SVG (preferred) or PNG
-- **Recommended size**: 300x80 pixels (or similar aspect ratio)
-- **Background**: White or transparent
-- **Filename**: `logo.svg` or `logo.png`
-
-## Additional Assets
-
-You can place other branding assets here:
-- `favicon.ico` - Browser favicon
-- `logo-dark.png` - Dark mode logo variant
-- Other images or branding materials
-
-All files in this directory will be copied to the frontend container at `/usr/share/nginx/html/`.
+Replace `logo.svg` and `logo-white.svg` together when changing the frontend logo. Keep the filenames unchanged unless the corresponding paths in `frontend/config-core_demo.json` are also updated. Rebuild the frontend image after changing assets.

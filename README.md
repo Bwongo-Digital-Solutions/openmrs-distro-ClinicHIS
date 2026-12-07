@@ -1,6 +1,6 @@
-# OpenMRS 3.0 Reference Application
+# ClinicHIS — OpenMRS 3.0 Clinical Information System
 
-This project holds the build configuration for the OpenMRS 3.0 reference application, found on
+This repository contains the build configuration for ClinicHIS, a ClinicHIS-branded OpenMRS 3.0 clinical information system based on the OpenMRS reference application.
 https://dev3.openmrs.org and https://o3.openmrs.org.
 
 ## Quick start

@@ -1,6 +1,6 @@
 @echo off
-REM ClinicEMR Docker Management Script for Windows
-REM This script helps manage the ClinicEMR Docker environment on Windows
+REM ClinicHIS Docker Management Script for Windows
+REM This script helps manage the ClinicHIS Docker environment on Windows
 
 setlocal enabledelayedexpansion
 
@@ -59,7 +59,7 @@ echo %INFO% Starting containers...
 docker compose up -d
 if %errorlevel% equ 0 (
     echo %SUCCESS% Containers started!
-    echo %INFO% ClinicEMR UI: http://localhost/openmrs/spa
+    echo %INFO% ClinicHIS UI: http://localhost/openmrs/spa
     echo %INFO% Legacy UI: http://localhost/openmrs
 ) else (
     echo %ERROR% Failed to start containers!
@@ -189,10 +189,10 @@ if %errorlevel% neq 0 (
 echo %INFO% Tagging and pushing images...
 for %%i in (gateway frontend backend) do (
     echo %INFO% Processing %%i...
-    docker tag openmrs-03-distro-clinicemr-%%i !DOCKER_USERNAME!/openmrs-clinicemr-%%i:!IMAGE_TAG!
-    docker push !DOCKER_USERNAME!/openmrs-clinicemr-%%i:!IMAGE_TAG!
+    docker tag openmrs-03-distro-clinichis-%%i !DOCKER_USERNAME!/openmrs-clinichis-%%i:!IMAGE_TAG!
+    docker push !DOCKER_USERNAME!/openmrs-clinichis-%%i:!IMAGE_TAG!
     if !errorlevel! equ 0 (
-        echo %SUCCESS% Pushed !DOCKER_USERNAME!/openmrs-clinicemr-%%i:!IMAGE_TAG!
+        echo %SUCCESS% Pushed !DOCKER_USERNAME!/openmrs-clinichis-%%i:!IMAGE_TAG!
     ) else (
         echo %ERROR% Failed to push %%i
     )
@@ -212,9 +212,9 @@ if "!DOCKER_USERNAME!"=="" (
 )
 for %%i in (gateway frontend backend) do (
     echo %INFO% Tagging %%i...
-    docker tag openmrs-03-distro-clinicemr-%%i !DOCKER_USERNAME!/openmrs-clinicemr-%%i:%2
+    docker tag openmrs-03-distro-clinichis-%%i !DOCKER_USERNAME!/openmrs-clinichis-%%i:%2
     if !errorlevel! equ 0 (
-        echo %SUCCESS% Tagged as !DOCKER_USERNAME!/openmrs-clinicemr-%%i:%2
+        echo %SUCCESS% Tagged as !DOCKER_USERNAME!/openmrs-clinichis-%%i:%2
     ) else (
         echo %ERROR% Failed to tag %%i
     )
@@ -297,7 +297,7 @@ goto end
 :usage
 echo.
 echo ====================================================================
-echo            ClinicEMR - Docker Management Script (Windows)
+echo            ClinicHIS - Docker Management Script (Windows)
 echo ====================================================================
 echo.
 echo Interactive Mode:
@@ -352,7 +352,7 @@ goto end
 :interactive_mode
 cls
 echo ====================================================================
-echo            ClinicEMR - Docker Management Menu (Windows)
+echo            ClinicHIS - Docker Management Menu (Windows)
 echo ====================================================================
 echo.
 echo Basic Operations:
