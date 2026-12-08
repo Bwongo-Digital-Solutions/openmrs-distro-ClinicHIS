@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <globalProperties>
+    <globalProperty>
+      <property>report.visitSummary.logourl</property>
+      <value>configuration/printing/eron-logo.png</value>
+    </globalProperty>
+    <globalProperty>
+      <property>report.visitSummary.size.width</property>
+      <value>210mm</value>
+    </globalProperty>
+    <globalProperty>
+      <property>report.visitSummary.size.height</property>
+      <value>297mm</value>
+    </globalProperty>
+    <globalProperty>
+      <property>report.visitSummary.labResults.conceptClasses</property>
+      <value>Test,LabSet</value>
+    </globalProperty>
+  </globalProperties>
+</config>
