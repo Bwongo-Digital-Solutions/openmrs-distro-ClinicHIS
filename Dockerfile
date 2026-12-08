@@ -38,3 +38,7 @@ COPY --from=dev /openmrs/distribution/openmrs-distro.properties /openmrs/distrib
 COPY --from=dev /openmrs/distribution/openmrs_modules /openmrs/distribution/openmrs_modules
 COPY --from=dev /openmrs/distribution/openmrs_owas /openmrs/distribution/openmrs_owas
 COPY --from=dev  /openmrs/distribution/openmrs_config /openmrs/distribution/openmrs_config
+
+# ClinicHIS Patient Documents: Initializer settings and facility logo for Visit Summary PDFs.
+COPY distro/src/main/resources/openmrs_config/jsonkeyvalues/patientdocuments.json /openmrs/distribution/openmrs_config/jsonkeyvalues/patientdocuments.json
+COPY frontend/assets/eron-logo.png /openmrs/distribution/openmrs_config/printing/eron-logo.png
