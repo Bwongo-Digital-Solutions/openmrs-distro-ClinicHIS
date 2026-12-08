@@ -38,7 +38,6 @@
     "@openmrs/esm-patient-registration-app": "next",
     "@openmrs/esm-patient-search-app": "next",
     "@openmrs/esm-patient-task-list-app": "next",
-    "@openmrs/esm-patient-tests-app": "next",
     "@openmrs/esm-patient-vitals-app": "next",
     "@openmrs/esm-patient-procedures-app": "next",
     "@openmrs/esm-primary-navigation-app": "next",
@@ -47,7 +46,8 @@
     "@openmrs/esm-stock-management-app": "next",
     "@openmrs/esm-system-admin-app": "next",
     "@openmrs/esm-user-onboarding-app": "next",
-    "@openmrs/esm-ward-app": "next"
+    "@openmrs/esm-ward-app": "next",
+    "@openmrs/esm-patient-tests-app": "packages/openmrs-esm-patient-tests-app-11.3.0-eron.1.tgz"
   },
   "excludedFrontendModules": []
 }
