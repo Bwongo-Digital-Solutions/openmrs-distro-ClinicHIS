@@ -65,11 +65,15 @@ concurrency:
 jobs:
   build-and-publish:
     name: Build and Publish the Backend Image
-    if: github.repository == 'openmrs/openmrs-distro-referenceapplication'
+    if: github.repository == 'Bwongo-Digital-Solutions/openmrs-distro-clinicemr'
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      packages: read
       id-token: write   # required for cosign keyless signing via OIDC
+    env:
+      GH_PACKAGES_USERNAME: ${{ github.actor }}
+      GH_PACKAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
@@ -105,6 +109,11 @@ jobs:
                 <id>openmrs-repo-snapshots</id>
                 <username>${MAVEN_REPO_USERNAME}</username>
                 <password>${MAVEN_REPO_API_KEY}</password>
+              </server>
+              <server>
+                <id>github</id>
+                <username>${GH_PACKAGES_USERNAME}</username>
+                <password>${GH_PACKAGES_TOKEN}</password>
               </server>
             </servers>
           </settings>
@@ -142,11 +151,15 @@ jobs:
     name: Build and Publish the Backend Image Without Demo Content
     # Skip for release-candidate builds: nothing consumes an rc-no-demo
     # image, and this job repeats the full multi-arch distro build.
-    if: github.repository == 'openmrs/openmrs-distro-referenceapplication' && !contains(inputs.docker_image_tag || 'nightly', '-rc.')
+    if: github.repository == 'Bwongo-Digital-Solutions/openmrs-distro-clinicemr' && !contains(inputs.docker_image_tag || 'nightly', '-rc.')
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      packages: read
       id-token: write   # required for cosign keyless signing via OIDC
+    env:
+      GH_PACKAGES_USERNAME: ${{ github.actor }}
+      GH_PACKAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
@@ -183,6 +196,11 @@ jobs:
                 <username>${MAVEN_REPO_USERNAME}</username>
                 <password>${MAVEN_REPO_API_KEY}</password>
               </server>
+              <server>
+                <id>github</id>
+                <username>${GH_PACKAGES_USERNAME}</username>
+                <password>${GH_PACKAGES_TOKEN}</password>
+              </server>
             </servers>
           </settings>
           EOF
@@ -217,12 +235,16 @@ jobs:
   build-nightly-with-data:
     name: Build and Publish Nightly With Data Images
     needs: build-and-publish
-    if: github.repository == 'openmrs/openmrs-distro-referenceapplication' && (inputs.docker_image_tag || 'nightly') == 'nightly'
+    if: github.repository == 'Bwongo-Digital-Solutions/openmrs-distro-clinicemr' && (inputs.docker_image_tag || 'nightly') == 'nightly'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
       contents: read
+      packages: read
       id-token: write   # required for cosign keyless signing via OIDC
+    env:
+      GH_PACKAGES_USERNAME: ${{ github.actor }}
+      GH_PACKAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
