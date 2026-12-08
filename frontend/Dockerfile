@@ -12,6 +12,10 @@ WORKDIR /app
 COPY spa-assemble-config.json .
 COPY spa-build-config.json .
 
+# ClinicHIS patient test-results print module (built from the maintained OpenMRS fork).
+RUN mkdir -p packages
+ADD https://github.com/Bwongo-Digital-Solutions/openmrs-esm-patient-chart/releases/download/patient-tests-11.3.0-eron.1/openmrs-esm-patient-tests-app-11.3.0-eron.1.tgz packages/openmrs-esm-patient-tests-app-11.3.0-eron.1.tgz
+
 ARG CACHE_BUST
 RUN mkdir -p configuration
 COPY ./configuration/*.json configuration
