@@ -1,0 +1,6 @@
+{
+  "report.visitSummary.logourl": "configuration/printing/eron-logo.png",
+  "report.visitSummary.size.width": "210mm",
+  "report.visitSummary.size.height": "297mm",
+  "report.visitSummary.labResults.conceptClasses": "Test,LabSet"
+}
