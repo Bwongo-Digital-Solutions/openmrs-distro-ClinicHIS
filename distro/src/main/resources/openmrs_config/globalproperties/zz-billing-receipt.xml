@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <globalProperties>
+    <globalProperty>
+      <property>billing.receipt.pageSize</property>
+      <value>A5</value>
+    </globalProperty>
+    <globalProperty>
+      <property>billing.receipt.facilityName</property>
+      <value>Eron Medical Services</value>
+    </globalProperty>
+    <globalProperty>
+      <property>billing.receipt.facilityTagline</property>
+      <value>ClinicHIS</value>
+    </globalProperty>
+    <globalProperty>
+      <property>billing.receipt.facilityContact</property>
+      <value>Tel: 0775-874-454 | Email: tmkmart@gmail.com</value>
+    </globalProperty>
+    <globalProperty>
+      <property>billing.currencySymbol</property>
+      <value>UGX</value>
+    </globalProperty>
+  </globalProperties>
+</config>

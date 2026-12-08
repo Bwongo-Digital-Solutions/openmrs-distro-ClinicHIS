@@ -11,6 +11,18 @@ ARG MVN_COMMAND="install"
 COPY pom.xml ./
 COPY distro ./distro/
 
+# Build the ClinicHIS billing module at the exact merged source commit and install
+# its OMOD into the local Maven repository before the distro SDK resolves modules.
+ARG BILLING_MODULE_COMMIT=e6477f002cf76e982c071c0b6df4973657ddf0e0
+ADD https://codeload.github.com/Bwongo-Digital-Solutions/openmrs-module-billing/tar.gz/${BILLING_MODULE_COMMIT} /tmp/openmrs-module-billing.tar.gz
+RUN mkdir -p /tmp/openmrs-module-billing && \
+    tar -xzf /tmp/openmrs-module-billing.tar.gz --strip-components=1 -C /tmp/openmrs-module-billing && \
+    rm /tmp/openmrs-module-billing.tar.gz
+RUN --mount=type=secret,id=m2settings,target=/usr/share/maven/ref/settings-docker.xml \
+    mvn -s /usr/share/maven/ref/settings-docker.xml \
+      -f /tmp/openmrs-module-billing/pom.xml \
+      -DskipTests install
+
 ARG CACHE_BUST
 # Build the distro, but only deploy from the amd64 build
 RUN --mount=type=secret,id=m2settings,target=/usr/share/maven/ref/settings-docker.xml \
