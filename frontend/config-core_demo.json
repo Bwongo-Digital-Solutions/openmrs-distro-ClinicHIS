@@ -30,6 +30,9 @@
       "action"
     ]
   },
+  "@openmrs/esm-billing-app": {
+    "defaultCurrency": "UGX"
+  },
   "@openmrs/esm-styleguide": {
     "Brand color #1": "#1976D2",
     "Brand color #2": "#0B3C49",
