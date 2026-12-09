@@ -13,7 +13,7 @@ function Invoke-Compose {
 }
 function Invoke-SslCompose {
     param([string[]]$ComposeArgs)
-    & docker compose -f docker-compose.yml -f docker-compose.ssl.yml @ComposeArgs
+    & docker compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.ssl.yml @ComposeArgs
     if ($LASTEXITCODE -ne 0) { throw "SSL docker compose failed (exit $LASTEXITCODE)." }
 }
 function Build-Stack { Write-Host "[INFO] Building images..."; Invoke-Compose @("build"); Write-Host "[OK] Build completed." }
