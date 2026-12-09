@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<globalProperties>
+  <globalProperty>
+    <property>billing.currencySymbol</property>
+    <value>UGX</value>
+    <description>Currency symbol displayed on ClinicHIS billing receipts.</description>
+  </globalProperty>
+</globalProperties>
