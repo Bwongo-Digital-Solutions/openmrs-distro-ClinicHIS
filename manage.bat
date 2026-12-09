@@ -98,14 +98,14 @@ goto end
 
 :start_ssl
 if not exist docker-compose.ssl.yml (echo [ERROR] docker-compose.ssl.yml is missing.& exit /b 1)
-docker compose -f docker-compose.yml -f docker-compose.ssl.yml up -d --build
+docker compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.ssl.yml up -d --build
 if errorlevel 1 exit /b 1
 echo [OK] SSL stack started.
 goto end
 
 :stop_ssl
 if not exist docker-compose.ssl.yml (echo [ERROR] docker-compose.ssl.yml is missing.& exit /b 1)
-docker compose -f docker-compose.yml -f docker-compose.ssl.yml stop
+docker compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.ssl.yml stop
 if errorlevel 1 exit /b 1
 echo [OK] SSL stack stopped; volumes preserved.
 goto end
