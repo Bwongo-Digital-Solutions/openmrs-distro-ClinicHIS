@@ -83,8 +83,8 @@ menu(){
     esac
   done
 }
-CMD="$1"
-if [ -z "$CMD" ]; then CMD=menu; fi
+CMD=menu
+if [ "$#" -gt 0 ]; then CMD="$1"; fi
 case "$CMD" in
   menu|-i|--interactive) menu ;;
   build) build_stack ;;
