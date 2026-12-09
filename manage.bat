@@ -171,18 +171,18 @@ echo 12^) Clean containers (preserve data)
 echo  0^) Exit
 set /p CHOICE="Select: "
 if "%CHOICE%"=="0" goto end
-if "%CHOICE%"=="1" set "CMD=build"& goto dispatch
-if "%CHOICE%"=="2" set "CMD=start"& goto dispatch
-if "%CHOICE%"=="3" set "CMD=build-start"& goto dispatch
-if "%CHOICE%"=="4" set "CMD=stop"& goto dispatch
-if "%CHOICE%"=="5" set "CMD=restart"& goto dispatch
-if "%CHOICE%"=="6" set "CMD=status"& goto dispatch
-if "%CHOICE%"=="7" set "CMD=logs"& set "ARG="& goto dispatch
-if "%CHOICE%"=="8" set "CMD=logs"& set "ARG=-f"& goto dispatch
-if "%CHOICE%"=="9" set /p ARG="Service (db/backend/frontend/gateway): "& set "CMD=shell"& goto dispatch
-if "%CHOICE%"=="10" set "CMD=start-ssl"& goto dispatch
-if "%CHOICE%"=="11" set "CMD=stop-ssl"& goto dispatch
-if "%CHOICE%"=="12" set "CMD=clean"& goto dispatch
+if "%CHOICE%"=="1" (set "CMD=build"& goto dispatch)
+if "%CHOICE%"=="2" (set "CMD=start"& goto dispatch)
+if "%CHOICE%"=="3" (set "CMD=build-start"& goto dispatch)
+if "%CHOICE%"=="4" (set "CMD=stop"& goto dispatch)
+if "%CHOICE%"=="5" (set "CMD=restart"& goto dispatch)
+if "%CHOICE%"=="6" (set "CMD=status"& goto dispatch)
+if "%CHOICE%"=="7" (set "CMD=logs"& set "ARG="& goto dispatch)
+if "%CHOICE%"=="8" (set "CMD=logs"& set "ARG=-f"& goto dispatch)
+if "%CHOICE%"=="9" (set /p ARG="Service (db/backend/frontend/gateway): "& set "CMD=shell"& goto dispatch)
+if "%CHOICE%"=="10" (set "CMD=start-ssl"& goto dispatch)
+if "%CHOICE%"=="11" (set "CMD=stop-ssl"& goto dispatch)
+if "%CHOICE%"=="12" (set "CMD=clean"& goto dispatch)
 echo Invalid selection.
 pause
 goto menu
