@@ -47,7 +47,7 @@ show_logs(){
     case "$1" in -f|--follow) FOLLOW=(-f) ;; *) SERVICE+=("$1") ;; esac
     shift
   done
-  compose logs --tail=100 "\${FOLLOW[@]}" "\${SERVICE[@]}"
+  compose logs --tail=100 "${FOLLOW[@]}" "${SERVICE[@]}"
 }
 open_shell(){
   SERVICE="$1"
