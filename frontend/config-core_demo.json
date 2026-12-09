@@ -4,21 +4,59 @@
     "showUpcomingAppointments": true,
     "extensionSlots": {
       "action-menu-patient-chart-items-slot": {
-        "order": ["order-basket-action-menu"]
+        "order": [
+          "order-basket-action-menu"
+        ]
       }
     }
   },
   "@openmrs/esm-ward-app": {
     "extensionSlots": {
       "action-menu-ward-patient-items-slot": {
-        "add": ["order-basket-action-menu"]
+        "add": [
+          "order-basket-action-menu"
+        ]
       }
     }
   },
   "@openmrs/esm-laboratory-app": {
-    "labTableColumns": ["name", "patientId", "urgency", "age", "sex", "totalOrders", "action"]
+    "labTableColumns": [
+      "name",
+      "patientId",
+      "urgency",
+      "age",
+      "sex",
+      "totalOrders",
+      "action"
+    ]
   },
   "@openmrs/esm-styleguide": {
-    "Brand color #1": "#005d5d"
+    "Brand color #1": "#1976D2",
+    "Brand color #2": "#0B3C49",
+    "Brand color #3": "#1976D2",
+    "logo": {
+      "src": "/openmrs/spa/logo.svg",
+      "alt": "ClinicHIS - Medical Records System"
+    }
+  },
+  "@openmrs/esm-login-app": {
+    "logo": {
+      "src": "${openmrsSpaBase}/eron-logo.png",
+      "alt": "Eron Medical Services"
+    },
+    "footer": {
+      "additionalLogos": [
+        {
+          "src": "/openmrs/spa/clinichis.png",
+          "alt": "ClinicHIS"
+        }
+      ]
+    }
+  },
+  "@openmrs/esm-primary-navigation-app": {
+    "logo": {
+      "src": "${openmrsSpaBase}/logo-white.svg",
+      "name": "ClinicHIS"
+    }
   }
 }
