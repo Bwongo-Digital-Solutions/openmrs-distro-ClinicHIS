@@ -33,7 +33,7 @@ Development mode is unavailable. Push/tag and destructive cleanup are omitted.
 EOF
 }
 compose(){ docker compose "$@"; }
-ssl_compose(){ docker compose -f docker-compose.yml -f docker-compose.ssl.yml "$@"; }
+ssl_compose(){ docker compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.ssl.yml "$@"; }
 build_stack(){ info "Building images..."; compose build; ok "Build completed."; }
 start_stack(){ compose up -d; ok "ClinicHIS started."; }
 build_start(){ compose up -d --build; ok "ClinicHIS built and started."; }
