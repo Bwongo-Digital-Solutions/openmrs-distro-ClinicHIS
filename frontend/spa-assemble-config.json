@@ -47,7 +47,8 @@
     "@openmrs/esm-stock-management-app": "next",
     "@openmrs/esm-system-admin-app": "next",
     "@openmrs/esm-user-onboarding-app": "next",
-    "@openmrs/esm-ward-app": "next"
+    "@openmrs/esm-ward-app": "next",
+    "@trigonal/esm-patient-report-app": "trigonal-esm-patient-report-app-1.0.0.tgz"
   },
   "excludedFrontendModules": []
 }

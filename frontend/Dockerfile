@@ -12,6 +12,10 @@ WORKDIR /app
 COPY spa-assemble-config.json .
 COPY spa-build-config.json .
 
+# NidanEHR patient document printing module (pinned to the Nidan source revision).
+RUN wget -q https://raw.githubusercontent.com/NidanHIS/nidan-docker/703b8c47e50a92f9323c754133f7c3066b4cd558/openmrs/frontend/packages/trigonal-esm-patient-report-app-1.0.0.tgz -O trigonal-esm-patient-report-app-1.0.0.tgz \\
+    && yarn add ./trigonal-esm-patient-report-app-1.0.0.tgz
+
 ARG CACHE_BUST
 RUN npx --legacy-peer-deps openmrs@${APP_SHELL_VERSION:-next} assemble --manifest --mode config --config spa-assemble-config.json --target ./spa
 RUN npx --legacy-peer-deps openmrs@${APP_SHELL_VERSION:-next} build --build-config spa-build-config.json --target ./spa
