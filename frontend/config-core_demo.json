@@ -7,6 +7,58 @@
         "order": [
           "order-basket-action-menu"
         ]
+      },
+      "patient-chart-dashboard-slot": {
+        "remove": [
+          "allergies-summary-dashboard",
+          "conditions-summary-dashboard",
+          "results-summary-dashboard",
+          "medications-summary-dashboard",
+          "patient-orders-summary-dashboard",
+          "patient-orders-fast-summary-dashboard",
+          "test-results-summary-dashboard",
+          "encounters-summary-dashboard",
+          "patient-radiology-orders-summary-dashboard",
+          "patient-procedure-order-summary-dashboard",
+          "patient-medical-supply-summary-dashboard",
+          "immunization-summary-dashboard",
+          "dental-summary-dashboard",
+          "attachments-results-summary-dashboard",
+          "patient-appointments-summary-dashboard",
+          "programs-summary-dashboard"
+        ],
+        "add": [
+          "nav-group#OrdersProceduresGroup",
+          "nav-group#ClinicalCareGroup"
+        ],
+        "configure": {
+          "nav-group#ClinicalCareGroup": {
+            "title": "Clinical Care",
+            "slotName": "clinical-care-group-slot"
+          },
+          "nav-group#OrdersProceduresGroup": {
+            "title": "Orders & Procedures",
+            "slotName": "orders-procedures-group-slot"
+          }
+        }
+      },
+      "clinical-care-group-slot": {
+        "add": [
+          "encounters-summary-dashboard",
+          "results-summary-dashboard",
+          "conditions-summary-dashboard",
+          "allergies-summary-dashboard",
+          "medications-summary-dashboard",
+          "test-results-summary-dashboard"
+        ]
+      },
+      "orders-procedures-group-slot": {
+        "add": [
+          "patient-orders-summary-dashboard",
+          "patient-orders-fast-summary-dashboard",
+          "patient-radiology-orders-summary-dashboard",
+          "patient-procedure-order-summary-dashboard"
+        ]
       }
     }
   },
@@ -84,5 +136,38 @@
     "hospitalLetterheadTopLines": [],
     "hospitalLetterheadBottomLines": [],
     "printLetterhead": true
+  },
+  "@kenyaemr/esm-imaging-orders-app": {
+    "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
+    "orders": {
+      "radiologyOrderTypeUuid": "c19c8e82-8b8d-4b4e-b1ff-3f09890b2db3"
+    },
+    "radiologyReportFormUuid": "052e2315-ffcc-36bd-a6ce-6851a9414361",
+    "radiologyPrivilege": "Get Radiology"
+  },
+  "@kenyaemr/esm-procedure-orders-app": {
+    "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18",
+    "procedureReportFormUuid": "dc3c02db-26b5-3731-8288-0319e5a33109",
+    "procedurePrivilege": "Get Procedures"
+  },
+  "@openmrs/esm-orderset-app": {
+    "labConceptSetUuid": "1748a953-d12e-4be1-914c-f6b096c6cdef",
+    "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
+    "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18"
+  },
+  "@openmrs/esm-patient-orders-app": {
+    "orderEncounterType": "39da3525-afe4-45ff-8977-c53b7b359158",
+    "careSettingUuid": "6f0c9a92-6f24-11e3-af88-005056821db0",
+    "showPrintButton": false,
+    "orderTypes": [],
+    "showReferenceNumberField": true,
+    "ordererProviderRoles": [],
+    "orderLocationTagName": "",
+    "labConceptSetUuid": "1748a953-d12e-4be1-914c-f6b096c6cdef",
+    "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
+    "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18",
+    "labOrderTypeUuid": "52a447d3-a64a-11e3-9aeb-50e549534c5e",
+    "radiologyOrderTypeUuid": "c19c8e82-8b8d-4b4e-b1ff-3f09890b2db3",
+    "procedureOrderTypeUuid": "4237a01f-29c5-4167-9d8e-96d6e590aa33"
   }
 }
