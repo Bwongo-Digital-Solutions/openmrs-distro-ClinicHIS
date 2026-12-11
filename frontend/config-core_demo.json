@@ -61,5 +61,28 @@
       "src": "${openmrsSpaBase}/logo-white.svg",
       "name": "ClinicHIS"
     }
+  },
+  "@trigonal/esm-report-app": {
+    "concepts": {
+      "systolicBloodPressureUuid": "5085AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "diastolicBloodPressureUuid": "5086AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "pulseUuid": "5087AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "temperatureUuid": "5088AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "oxygenSaturationUuid": "5092AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "heightUuid": "5090AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "weightUuid": "5089AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "respiratoryRateUuid": "5242AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "generalPatientNoteUuid": "165095AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "midUpperArmCircumferenceUuid": "1343AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "notesConceptUuid": [
+        "162169AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      ]
+    },
+    "hospitalName": "Eron Medical Services",
+    "hospitalAddress": "",
+    "hospitalContactInfo": "0775-874-454 | tmkmart@gmail.com",
+    "hospitalLetterheadTopLines": [],
+    "hospitalLetterheadBottomLines": [],
+    "printLetterhead": true
   }
 }
