@@ -18,9 +18,6 @@
           "patient-orders-fast-summary-dashboard",
           "test-results-summary-dashboard",
           "encounters-summary-dashboard",
-          "patient-radiology-orders-summary-dashboard",
-          "patient-procedure-order-summary-dashboard",
-          "patient-medical-supply-summary-dashboard",
           "immunization-summary-dashboard",
           "dental-summary-dashboard",
           "attachments-results-summary-dashboard",
@@ -55,9 +52,7 @@
       "orders-procedures-group-slot": {
         "add": [
           "patient-orders-summary-dashboard",
-          "patient-orders-fast-summary-dashboard",
-          "patient-radiology-orders-summary-dashboard",
-          "patient-procedure-order-summary-dashboard"
+          "patient-orders-fast-summary-dashboard"
         ]
       }
     }
