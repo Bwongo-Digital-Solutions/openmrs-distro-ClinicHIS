@@ -137,19 +137,6 @@
     "hospitalLetterheadBottomLines": [],
     "printLetterhead": true
   },
-  "@kenyaemr/esm-imaging-orders-app": {
-    "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
-    "orders": {
-      "radiologyOrderTypeUuid": "c19c8e82-8b8d-4b4e-b1ff-3f09890b2db3"
-    },
-    "radiologyReportFormUuid": "052e2315-ffcc-36bd-a6ce-6851a9414361",
-    "radiologyPrivilege": "Get Radiology"
-  },
-  "@kenyaemr/esm-procedure-orders-app": {
-    "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18",
-    "procedureReportFormUuid": "dc3c02db-26b5-3731-8288-0319e5a33109",
-    "procedurePrivilege": "Get Procedures"
-  },
   "@openmrs/esm-orderset-app": {
     "labConceptSetUuid": "1748a953-d12e-4be1-914c-f6b096c6cdef",
     "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
@@ -168,6 +155,16 @@
     "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18",
     "labOrderTypeUuid": "52a447d3-a64a-11e3-9aeb-50e549534c5e",
     "radiologyOrderTypeUuid": "c19c8e82-8b8d-4b4e-b1ff-3f09890b2db3",
-    "procedureOrderTypeUuid": "4237a01f-29c5-4167-9d8e-96d6e590aa33"
+    "procedureOrderTypeUuid": "b4a7c280-369e-4d12-9ce8-18e36783fed6"
+  },
+  "@epcare/esm-imaging-orders-app": {
+    "radiologyConceptSetUuid": "cd9f116c-517d-439e-847d-d8d257434083",
+    "orders": {
+      "radiologyOrderTypeUuid": "c19c8e82-8b8d-4b4e-b1ff-3f09890b2db3"
+    }
+  },
+  "@epcare/esm-procedure-orders-app": {
+    "procedureOrderTypeUuid": "b4a7c280-369e-4d12-9ce8-18e36783fed6",
+    "procedureConceptSetUuid": "0c3019b0-9bd3-4bc7-8e2c-e6230c31ed18"
   }
 }
