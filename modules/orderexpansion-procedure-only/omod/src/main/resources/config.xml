@@ -10,4 +10,5 @@
   <require_version>${openmrsPlatformVersion}</require_version>
   <require_modules><require_module>org.openmrs.module.webservices.rest</require_module></require_modules>
   <mappingFiles>ProcedureOrder.hbm.xml</mappingFiles>
+  <advice><point>org.openmrs.api.OrderService</point><class>org.openmrs.module.orderexpansion.advice.EnhanceOrderContextForCustomTypesAdvice</class></advice>
 </module>
