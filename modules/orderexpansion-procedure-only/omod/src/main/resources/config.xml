@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module configVersion="1.2">
+  <id>orderexpansion-procedure-only</id>
+  <name>ClinicHIS Procedure Order Expansion</name>
+  <version>${project.parent.version}</version>
+  <package>org.openmrs.module.orderexpansion</package>
+  <author>Bwongo Digital Solutions (adapted from EPCare)</author>
+  <description>Procedure Order REST and persistence support for ClinicHIS. Medical Supply functionality is excluded.</description>
+  <activator>org.openmrs.module.orderexpansion.Activator</activator>
+  <require_version>${openmrsPlatformVersion}</require_version>
+  <require_modules><require_module>org.openmrs.module.webservices.rest</require_module></require_modules>
+  <mappingFiles>ProcedureOrder.hbm.xml</mappingFiles>
+</module>
