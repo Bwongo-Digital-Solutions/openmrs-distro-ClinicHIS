@@ -219,6 +219,7 @@
       <id>distro</id>
       <modules>
         <module>distro</module>
+        <module>modules/orderexpansion-procedure-only</module>
       </modules>
     </profile>
     <profile>
