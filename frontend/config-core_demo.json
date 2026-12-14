@@ -89,7 +89,7 @@
       "alt": "ClinicHIS - Medical Records System"
     }
   },
-  "@openmrs/esm-login-app": {
+  "@bwongo-digital-solutions/esm-login-app": {
     "logo": {
       "src": "${openmrsSpaBase}/eron-logo.png",
       "alt": "Eron Medical Services"
