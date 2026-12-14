@@ -51,6 +51,7 @@
     <patientflags.version>3.0.10</patientflags.version>
     <o3forms.version>2.3.0</o3forms.version>
     <emrapi.version>3.5.1</emrapi.version>
+    <orderexpansion.version>5.1.0</orderexpansion.version>
     <event.version>4.0.0</event.version>
     <bedmanagement.version>7.2.0</bedmanagement.version>
     <!-- Stock Management and Billing -->
@@ -222,6 +223,12 @@
       <groupId>org.openmrs.module</groupId>
       <artifactId>emrapi-omod</artifactId>
       <version>${emrapi.version}</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.openmrs.module</groupId>
+      <artifactId>orderexpansion-omod</artifactId>
+      <version>${orderexpansion.version}</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
