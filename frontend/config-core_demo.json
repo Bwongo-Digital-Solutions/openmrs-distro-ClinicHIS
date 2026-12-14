@@ -90,6 +90,10 @@
     }
   },
   "@bwongo-digital-solutions/esm-login-app": {
+    "chooseLocation": {
+      "enabled": true,
+      "useLoginLocationTag": true
+    },
     "logo": {
       "src": "${openmrsSpaBase}/eron-logo.png",
       "alt": "Eron Medical Services"
@@ -97,7 +101,7 @@
     "footer": {
       "additionalLogos": [
         {
-          "src": "/openmrs/spa/clinichis.png",
+          "src": "/openmrs/spa/logo-white.svg",
           "alt": "ClinicHIS"
         }
       ]

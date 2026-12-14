@@ -15,7 +15,7 @@
     "@openmrs/esm-home-app": "next",
     "@openmrs/esm-implementer-tools-app": "next",
     "@openmrs/esm-laboratory-app": "next",
-    "@bwongo-digital-solutions/esm-login-app": "11.0.0-eron.1",
+    "@bwongo-digital-solutions/esm-login-app": "11.0.0-eron.2",
     "@openmrs/esm-metadataexport-app": "next",
     "@openmrs/esm-openconceptlab-app": "next",
     "@openmrs/esm-patient-allergies-app": "next",
