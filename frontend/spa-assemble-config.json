@@ -49,8 +49,8 @@
     "@openmrs/esm-user-onboarding-app": "next",
     "@openmrs/esm-ward-app": "next",
     "@trigonal/esm-patient-report-app": "trigonal-esm-patient-report-app-1.0.0.tgz",
-    "@epcare/esm-imaging-orders-app": "4.0.5",
-    "@epcare/esm-procedure-orders-app": "4.0.5"
+    "@epcare/esm-imaging-orders-app": "4.0.6-pre.9",
+    "@epcare/esm-procedure-orders-app": "4.0.6-pre.9"
   },
   "excludedFrontendModules": []
 }
