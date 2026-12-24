@@ -27,9 +27,9 @@ RUN cp /openmrs_distro/distro/target/sdk-distro/web/openmrs-distro.properties /o
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_modules /openmrs/distribution/openmrs_modules/
 
 # Add UgandaEMR Sync as a bundled backend OMOD, alongside the SDK-resolved modules.
-RUN curl --fail --location --retry 3 \\
-    "https://github.com/Bwongo-Digital-Solutions/openmrs-module-ugandaemr-sync/releases/download/v${UGANDAEMRSYNC_VERSION}/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" \\
-    --output "/openmrs/distribution/openmrs_modules/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" && \\
+RUN curl --fail --location --retry 3 \
+    "https://github.com/Bwongo-Digital-Solutions/openmrs-module-ugandaemr-sync/releases/download/v${UGANDAEMRSYNC_VERSION}/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" \
+    --output "/openmrs/distribution/openmrs_modules/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" && \
     echo "${UGANDAEMRSYNC_SHA256}  /openmrs/distribution/openmrs_modules/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" | sha256sum --check --strict
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_owas /openmrs/distribution/openmrs_owas/
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_config /openmrs/distribution/openmrs_config/
