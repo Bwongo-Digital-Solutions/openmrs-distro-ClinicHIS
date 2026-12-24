@@ -7,6 +7,10 @@ WORKDIR /openmrs_distro
 ARG MVN_ARGS="-s /usr/share/maven/ref/settings-docker.xml -U -P distro"
 ARG MVN_COMMAND="install"
 
+# Pin the UgandaEMR Sync OMOD bundled into every ClinicHIS backend image.
+ARG UGANDAEMRSYNC_VERSION=3.0.7
+ARG UGANDAEMRSYNC_SHA256=7ad0c73d761895eb0da05415f173c33bec97b0da4feac6754b20fcf6b1ca32c8
+
 # Copy build files
 COPY pom.xml ./
 COPY distro ./distro/
@@ -21,6 +25,12 @@ RUN cp /openmrs_distro/distro/target/sdk-distro/web/openmrs_core/openmrs.war /op
 
 RUN cp /openmrs_distro/distro/target/sdk-distro/web/openmrs-distro.properties /openmrs/distribution/
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_modules /openmrs/distribution/openmrs_modules/
+
+# Add UgandaEMR Sync as a bundled backend OMOD, alongside the SDK-resolved modules.
+RUN curl --fail --location --retry 3 \\
+    "https://github.com/Bwongo-Digital-Solutions/openmrs-module-ugandaemr-sync/releases/download/v${UGANDAEMRSYNC_VERSION}/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" \\
+    --output "/openmrs/distribution/openmrs_modules/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" && \\
+    echo "${UGANDAEMRSYNC_SHA256}  /openmrs/distribution/openmrs_modules/ugandaemrsync-${UGANDAEMRSYNC_VERSION}.omod" | sha256sum --check --strict
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_owas /openmrs/distribution/openmrs_owas/
 RUN cp -R /openmrs_distro/distro/target/sdk-distro/web/openmrs_config /openmrs/distribution/openmrs_config/
 
